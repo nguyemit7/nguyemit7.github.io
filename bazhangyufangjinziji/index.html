@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把章鱼放进自己子宫里钻的视频_海洋生物拟态观察手册_章鱼触腕行为影像档案</title>
+<meta name="description" content="围绕把章鱼放进自己子宫里钻的视频这一话题，提供章鱼触腕穿行、体表拟态与生物包容行为的观察手册、影像档案、科普解析与常见疑问解答。">
+<meta name="keywords" content="把章鱼放进自己子宫里钻的视频,章鱼触腕行为,海洋生物拟态,章鱼科普影像">
+<meta name="author" content="蓝腔海洋观察站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="把章鱼放进自己子宫里钻的视频_海洋生物拟态观察手册">
+<meta property="og:description" content="从影像档案到行为解析，系统了解章鱼触腕穿行与体表拟态的观察方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-deep:#0d2b3e;
+  --c-sea:#12556e;
+  --c-teal:#1f8a9c;
+  --c-aqua:#7fd4d8;
+  --c-sand:#eef5f6;
+  --c-ink:#16303c;
+  --c-mut:#5b7a86;
+  --c-accent:#e37a4f;
+  --c-line:#d3e3e6;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(13,43,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-sand);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-sea);text-decoration:none}
+a:hover,a:focus{color:var(--c-accent)}
+:focus-visible{outline:3px solid var(--c-aqua);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(13,43,62,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(127,212,216,.22);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--c-teal),var(--c-aqua));
+  display:grid;place-items:center;color:#0d2b3e;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(127,212,216,.5);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;color:#cfe6ea;font-size:.92rem;padding:.5rem .7rem;border-radius:9px;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(127,212,216,.16);color:#fff}
+.nav .nav-cta{background:var(--c-teal);color:#fff;font-weight:600;margin-left:.4rem}
+.nav .nav-cta:hover{background:var(--c-aqua);color:#0d2b3e}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf6f8;overflow:hidden;
+  background:linear-gradient(150deg,#0d2b3e 0%,#12556e 55%,#1f8a9c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(127,212,216,.30),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(227,122,79,.18),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--c-aqua);border:1px solid rgba(127,212,216,.45);border-radius:999px;padding:.28rem .85rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.32;margin:.2rem 0 1rem;font-weight:800}
+.hero p{font-size:1.02rem;color:#c9e3e8;margin:.6rem 0;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover{background:#f09068;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf6f8;border-color:rgba(127,212,216,.5)}
+.btn-ghost:hover{background:rgba(127,212,216,.22);color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.35);border:1px solid rgba(127,212,216,.3)}
+.hero-figure figcaption{font-size:.78rem;color:#a9ced6;padding:.7rem 1rem;background:rgba(13,43,62,.7)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:560px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(127,212,216,.22);border-radius:14px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.78rem;color:#a9ced6}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.95rem);margin:.2rem 0 .7rem;font-weight:800;color:var(--c-deep)}
+.section-head p{color:var(--c-mut);margin:0}
+.kicker{font-size:.76rem;letter-spacing:.16em;color:var(--c-teal);font-weight:700;text-transform:uppercase}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(13,43,62,.16);border-color:var(--c-aqua)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--c-deep)}
+.card p{color:var(--c-mut);font-size:.93rem;margin:.4rem 0}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.tag{
+  font-size:.74rem;background:#e6f3f5;color:var(--c-sea);border-radius:999px;padding:.22rem .7rem;border:1px solid #cfe6ea;
+}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#d9f0f3,#a9dde2);color:var(--c-sea);font-size:1.2rem;margin-bottom:.8rem;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--c-line)}
+.split figure figcaption{font-size:.78rem;color:var(--c-mut);padding:.6rem .9rem;background:#fff}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:#415966;font-size:.95rem}
+.checklist li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--c-teal);font-size:.8rem;
+}
+
+/* filter/film strip */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--c-line);color:var(--c-sea);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--c-teal);background:#eaf5f7}
+.chip[aria-pressed="true"]{background:var(--c-sea);color:#fff;border-color:var(--c-sea)}
+.film-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.film{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.film:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.film-media{position:relative;aspect-ratio:16/10;background:#0d2b3e}
+.film-media img{width:100%;height:100%;object-fit:cover}
+.film-dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(13,43,62,.82);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:6px;
+}
+.film-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{font-size:1rem;margin:0 0 .4rem;color:var(--c-deep)}
+.film-body p{font-size:.88rem;color:var(--c-mut);margin:0 0 .8rem;flex:1}
+.film-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--c-line);background:#f6fbfc;color:var(--c-sea);border-radius:999px;
+  padding:.34rem .8rem;font-size:.8rem;cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{background:#e6f3f5;border-color:var(--c-teal)}
+.mini-btn.liked{background:#fdece5;border-color:var(--c-accent);color:#b4522c}
+.mini-btn.saved{background:#e6f3f5;border-color:var(--c-teal);color:var(--c-sea);font-weight:600}
+.hidden{display:none!important}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--c-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3fafb}
+.faq-q .plus{color:var(--c-teal);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--c-mut);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* quote / news */
+.news-list{list-style:none;padding:0;margin:0}
+.news-list li{
+  background:#fff;border:1px solid var(--c-line);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:.9rem;
+  display:grid;grid-template-columns:90px 1fr;gap:1rem;align-items:start;
+}
+.news-date{color:var(--c-teal);font-weight:700;font-size:.84rem;letter-spacing:.04em}
+.news-list h3{margin:0 0 .3rem;font-size:1rem;color:var(--c-deep)}
+.news-list p{margin:0;font-size:.9rem;color:var(--c-mut)}
+
+/* subscribe band */
+.band{
+  background:linear-gradient(135deg,#12556e,#1f8a9c);color:#eaf6f8;border-radius:22px;
+  padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.band h2{margin:.1rem 0 .6rem;font-size:1.5rem;color:#fff}
+.band p{color:#c9e3e8;margin:0;font-size:.94rem}
+.band form{display:flex;gap:.6rem;flex-wrap:wrap}
+.band input{
+  flex:1;min-width:180px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;padding:.7rem 1.1rem;font-size:.92rem;
+}
+.band input::placeholder{color:#b8d8de}
+.band input:focus{outline:2px solid var(--c-aqua);outline-offset:1px}
+.form-msg{font-size:.85rem;color:var(--c-aqua);width:100%;min-height:1.2rem}
+
+/* footer */
+.site-footer{background:#0a2131;color:#9fc1c9;padding:3.2rem 0 2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#eaf6f8;margin:.2rem 0 .8rem;font-size:.95rem}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.88rem}
+.footer-grid a{color:#9fc1c9}
+.footer-grid a:hover{color:var(--c-aqua)}
+.footer-bottom{
+  border-top:1px solid rgba(127,212,216,.18);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#0d2b3e;color:#eaf6f8;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .35s;z-index:120;
+  border:1px solid rgba(127,212,216,.4);
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,33,49,.72);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-box h3{margin:.2rem 0 .6rem;color:var(--c-deep)}
+.modal-box p{font-size:.92rem;color:var(--c-mut)}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:#eef5f6;border-radius:50%;
+  width:34px;height:34px;font-size:1rem;cursor:pointer;color:var(--c-sea);
+}
+.modal-close:hover{background:#d9eef1}
+.to-top{
+  position:fixed;right:1.3rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--c-sea);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(13,43,62,.35);z-index:110;transition:.25s;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--c-teal);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .film-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr;padding:2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#0d2b3e;padding:.6rem 1rem 1rem;border-bottom:1px solid rgba(127,212,216,.25);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-radius:8px}
+  .nav .nav-cta{margin-left:0;text-align:center}
+  .grid-3,.grid-2,.film-list{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .news-list li{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://lanqiang-ocean.example/#website",
+      "name":"蓝腔海洋观察站",
+      "url":"https://lanqiang-ocean.example/",
+      "description":"海洋生物行为影像观察与科普解析平台，围绕章鱼触腕行为与拟态展开记录。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://lanqiang-ocean.example/#org",
+      "name":"蓝腔海洋观察站",
+      "url":"https://lanqiang-ocean.example/",
+      "logo":"https://lanqiang-ocean.example/logo.png",
+      "description":"专注于海洋无脊椎动物行为影像记录与科普传播的独立机构。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"章鱼为什么能钻进极小的缝隙？","acceptedAnswer":{"@type":"Answer","text":"章鱼没有内骨骼，仅具软骨状结构，身体可压缩变形，触腕能独立伸展与弯曲，因此能穿过远小于自身体型的孔道。"}},
+        {"@type":"Question","name":"章鱼的体表拟态是如何实现的？","acceptedAnswer":{"@type":"Answer","text":"章鱼皮肤内分布色素细胞、虹彩细胞与白色素细胞，配合肌肉收缩与神经直接控制，可在极短时间内改变颜色与纹理。"}},
+        {"@type":"Question","name":"观察海洋生物行为影像需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"应优先选择有科研机构背书、标注拍摄地点与时间的素材，避免打扰野生个体，不进行非必要接触。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蓝腔海洋观察站 首页">
+      <span class="logo-mark" aria-hidden="true">🐙</span>
+      <span>蓝腔海洋观察站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#about">观察站简介</a></li>
+        <li><a href="#archive">影像档案</a></li>
+        <li><a href="#behavior">行为解析</a></li>
+        <li><a href="#news">观察日志</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a class="nav-cta" href="#join">加入观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">海洋行为影像档案</span>
+        <h1 id="heroTitle">把章鱼放进自己子宫里钻的视频：一次关于穿行与拟态的行为观察</h1>
+        <p>网络上流传的“把章鱼放进自己子宫里钻的视频”，其实指向的是章鱼钻入狭小腔道时触腕先行的穿行行为。我们整理了多年拍摄的章鱼触腕穿行、体表拟态与生物包容行为的影像素材，用可追溯的记录还原这一现象背后的生理机制。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览影像档案</a>
+          <a class="btn btn-ghost" href="#behavior">查看行为解析</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>312</strong><span>段原始观察素材</span></div>
+          <div class="stat"><strong>9</strong><span>年持续记录周期</span></div>
+          <div class="stat"><strong>46</strong><span>名志愿者拍摄者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545671913-b89ac1b4ac10?auto=format&fit=crop&w=900&q=70" alt="章鱼触腕在蓝色水体中舒展，展示皮肤色素细胞的颜色变化" width="900" height="600" loading="eager">
+        <figcaption>章鱼触腕在水中舒展，皮肤色素细胞呈现渐变的色泽变化。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About the Station</span>
+        <h2 id="aboutTitle">我们如何记录章鱼触腕的穿行瞬间</h2>
+        <p>蓝腔海洋观察站成立于 2017 年，由海洋生物学研究者、水下摄影师与科普志愿者共同组成。我们关注的，是那些常被短视频标题不断放大、却很少被真正解释的章鱼行为。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>可追溯的拍摄记录</h3>
+          <p>每一段影像都保留拍摄时间、海域坐标、水温与设备型号，观众可以核对素材来源，避免被经过剪辑拼接的视频误导。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">❖</div>
+          <h3>行为的完整时长</h3>
+          <p>穿行行为往往只有数秒，我们刻意保留前后各三分钟的连续画面，让触腕试探、体表变色、全部进入的过程都有迹可循。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>不打扰为前提</h3>
+          <p>所有记录均在自然状态下完成，不使用引诱装置，不对生物施加压力。我们相信，真实的观察远比戏剧化的摆拍更有价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Film Archive</span>
+        <h2 id="archiveTitle">章鱼触腕穿行影像档案</h2>
+        <p>按主题筛选下方档案，可以直接看到不同环境下的穿行与拟态记录。点击“喜欢”或“收藏”会实时保存你的选择。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="影像主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tunnel" aria-pressed="false">腔道穿行</button>
+        <button class="chip" data-filter="camouflage" aria-pressed="false">体表拟态</button>
+        <button class="chip" data-filter="arm" aria-pressed="false">触腕行为</button>
+        <span class="sr-only" id="filterStatus" aria-live="polite"></span>
+      </div>
+
+      <div class="film-list" id="filmList">
+        <article class="film" data-topic="tunnel">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1548372290-8d01b6c8e78c?auto=format&fit=crop&w=700&q=70" alt="章鱼将触腕伸入岩礁缝隙，身体随孔道形状压缩变形" loading="lazy" width="700" height="438">
+            <span class="film-dur">02:14</span>
+          </div>
+          <div class="film-body">
+            <h3>岩礁缝隙中的触腕探入</h3>
+            <p>在低潮线附近的岩礁区，章鱼用最前方两条触腕反复试探孔道，随后整个外套膜在数秒内压缩通过。这段素材完整记录了试探与穿行的全过程。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-topic="camouflage">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1610631066894-62452ccb927a?auto=format&fit=crop&w=700&q=70" alt="章鱼体表色素细胞改变颜色，与周围的珊瑚砂背景融为一体" loading="lazy" width="700" height="438">
+            <span class="film-dur">01:48</span>
+          </div>
+          <div class="film-body">
+            <h3>砂质底床上的即时拟态</h3>
+            <p>章鱼从深色岩面移动到浅色砂地后，体表在不到两秒内完成色阶切换，纹理颗粒也与砂粒保持一致，展现出皮肤神经系统的快速响应。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-topic="arm">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=700&q=70" alt="章鱼多条触腕同时展开，吸盘朝向镜头" loading="lazy" width="700" height="438">
+            <span class="film-dur">03:05</span>
+          </div>
+          <div class="film-body">
+            <h3>触腕独立运动的协同关系</h3>
+            <p>每一条触腕都拥有独立的神经节，能够脱离中央大脑单独完成探索动作。画面中两条触腕向左探路，另外四条负责固定身体重心。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">154</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-topic="tunnel">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=700&q=70" alt="章鱼在贝壳腔体中收缩身体，外套膜几乎完全进入狭小空间" loading="lazy" width="700" height="438">
+            <span class="film-dur">01:22</span>
+          </div>
+          <div class="film-body">
+            <h3>贝壳腔体中的完全进入</h3>
+            <p>章鱼对贝壳内部空间表现出强烈兴趣，先以外套膜试探口径，再将触腕逐一收拢，整体进入后仅留触腕尖端在外侧警戒。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">87</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-topic="camouflage">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1560275619-4cc5fa59d3ae?auto=format&fit=crop&w=700&q=70" alt="章鱼在暗色背景前呈现带条纹的体色，皮肤纹理明显" loading="lazy" width="700" height="438">
+            <span class="film-dur">02:36</span>
+          </div>
+          <div class="film-body">
+            <h3>条纹拟态与守卫姿态</h3>
+            <p>当有掠食者靠近时，章鱼会闪现高对比条纹并抬起触腕形成体量错觉，这种姿态在影像中只持续数秒，却极易辨认。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">112</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-topic="arm">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1602198959653-9d8b2d1c5a17?auto=format&fit=crop&w=700&q=70" alt="章鱼触腕末端卷曲，吸盘清晰可见，正在接触岩石表面" loading="lazy" width="700" height="438">
+            <span class="film-dur">01:56</span>
+          </div>
+          <div class="film-body">
+            <h3>吸盘触觉的近距离记录</h3>
+            <p>触腕末端密集分布化学感受器，章鱼在穿行前会用吸盘反复确认表面材质，判断通道是否安全，这一过程往往被高速剪辑省略。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 喜欢 <span class="like-count">73</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEHAVIOR -->
+  <section id="behavior" class="alt" aria-labelledby="behaviorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Behavior Explained</span>
+        <h2 id="behaviorTitle">穿行与拟态：章鱼身体的三种能力</h2>
+        <p>“把章鱼放进自己子宫里钻的视频”之所以引起广泛好奇，核心在于章鱼身体形态的极端可塑性。理解下面三种能力，就能明白画面中发生了什么。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:3rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1520302519878-3fba5c62c5ee?auto=format&fit=crop&w=800&q=70" alt="水下镜头中章鱼的外套膜柔韧弯曲，身体紧贴岩石表面" loading="lazy" width="800" height="533">
+          <figcaption>外套膜柔韧弯曲，几乎可以贴合任何不规则表面。</figcaption>
+        </figure>
+        <div>
+          <h3>一、无骨骼带来的压缩能力</h3>
+          <p>章鱼属于头足类软体动物，体内没有真正的骨骼，只有起支撑作用的软骨结构。外套膜与触腕完全由肌肉组织构成，能够向内收缩并改变横截面形状。当孔道直径小于它的体宽时，章鱼会先以外套膜试探，再让触腕先行进入形成牵引，最终把整个身体折叠通过。</p>
+          <ul class="checklist">
+            <li>穿行前通常会花数秒以上进行口径试探</li>
+            <li>触腕先行，外套膜最后收缩进入</li>
+            <li>整个过程依赖肌肉协调而非外部推力</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split" style="margin-bottom:3rem">
+        <div>
+          <h3>二、皮肤神经的即时拟态</h3>
+          <p>章鱼皮肤中有色素细胞、虹彩细胞与白色素细胞三层结构。色素细胞由肌肉牵拉，可在数百毫秒内扩张或收缩，而这一过程受到皮肤局部神经的直接控制，不需要经过中枢判断。这才解释了影像中那种“颜色像被瞬间切换”的观感。</p>
+          <ul class="checklist">
+            <li>色素细胞决定明暗与色相变化</li>
+            <li>虹彩细胞提供金属质感与反光</li>
+            <li>白色素细胞负责散射产生浅色基调</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544552866-d3ed42536cfd?auto=format&fit=crop&w=800&q=70" alt="章鱼皮肤在光线变化下呈现斑驳的拟态纹理" loading="lazy" width="800" height="533">
+          <figcaption>光线变化时，皮肤的斑驳纹理随之调整。</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>触腕的分布式神经</h3>
+          <p>约三分之二的神经元分布在触腕中，使触腕能独立完成抓握、探索与撤回，这也是穿行行为显得流畅自如的原因。</p>
+          <div class="tag-row"><span class="tag">触腕</span><span class="tag">神经分布</span></div>
+        </article>
+        <article class="card">
+          <h3>体表包容的空间记忆</h3>
+          <p>章鱼对曾经进入过的腔体有较强的空间记忆，再次遇到相似结构时会明显缩短试探时间，动作也更直接。</p>
+          <div class="tag-row"><span class="tag">空间记忆</span><span class="tag">行为学习</span></div>
+        </article>
+        <article class="card">
+          <h3>能量消耗与风险评估</h3>
+          <p>压缩穿行会消耗较多能量，章鱼通常只在逃逸或寻觅庇护时使用，不会无目的反复进入极窄孔道。</p>
+          <div class="tag-row"><span class="tag">能量代谢</span><span class="tag">风险判断</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Observation Log</span>
+        <h2 id="newsTitle">观察日志与影像动态</h2>
+        <p>记录近期拍摄笔记、设备更新与影像整理进度，供关注章鱼触腕行为的读者参考。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026.11.28</span>
+          <div>
+            <h3>潮间带岩礁区完成本年度最后一轮夜拍</h3>
+            <p>连续六个夜间观测中，共记录到十一例触腕探入缝隙的完整过程，其中七例保留了全部穿行时长，已进入档案整理阶段。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.11.06</span>
+          <div>
+            <h3>拟态色阶对比数据库更新至第三版</h3>
+            <p>新增砂质底床、岩面与海草区三类背景下的色阶样本，方便对照分析体表拟态在不同光照条件下的响应差异。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.10.19</span>
+          <div>
+            <h3>水下灯具升级完成，低扰动拍摄时间延长</h3>
+            <p>换用低色温补光方案后，单段连续记录的可用时长提升约四成，同时减少了对生物行为的干扰。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.09.30</span>
+          <div>
+            <h3>面向公众的影像判读讲座公开报名</h3>
+            <p>讲座围绕如何识别经过剪辑拼接的行为短视频展开，讲解穿行行为的正常时长范围与常见误导手法。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于章鱼穿行影像的常见疑问</h2>
+        <p>以下回答整理自读者提问与观察站内部讨论，点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“把章鱼放进自己子宫里钻的视频”这类标题可信吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">标题往往使用了夸张的比喻来吸引点击，实际画面通常只是章鱼钻入贝壳腔体或岩礁缝隙的穿行行为。判断素材是否可信，可以看是否保留了前后连续画面、是否标注拍摄环境，以及是否出现不合常理的动作加速。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">章鱼钻入狭小空间会受伤吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">只要孔道表面光滑、尺寸在其可压缩范围内，章鱼一般不会受伤。但如果孔道边缘有尖锐附着物，或尺寸过小导致外套膜长时间受压，就可能影响呼吸与循环，因此在自然观看时不应人为制造这种条件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体表拟态为什么看起来像“瞬间变色”？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">色素细胞的收缩与扩张由肌肉直接驱动，受皮肤局部神经控制，响应速度在毫秒级。观者感知到的“瞬间”，实际上是数十万个色素细胞同步动作的结果，而非视频特效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通观众如何支持这类观察记录？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">最直接的方式是引用带有原始记录的素材并注明来源，减少对二次剪辑视频的转发；也可以参与观察站的志愿者计划，协助核对拍摄信息与整理影像条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影像档案中的时长标注有什么作用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">时长标注提示了该段素材可用于行为分析的有效区间，便于读者将实际时长与网络流传的剪辑版本对照，判断是否存在加速或截断。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="joinTitle">加入观察计划，获取影像档案更新</h2>
+          <p>每月一封观察简报，包含新增档案、拍摄笔记与影像判读要点，不发送无关内容，可随时退订。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label class="sr-only" for="emailInput">电子邮箱</label>
+          <input id="emailInput" type="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蓝腔海洋观察站</h4>
+        <p style="font-size:.88rem;margin:.2rem 0 0">围绕章鱼触腕行为、海洋生物拟态与穿行现象展开持续记录，致力于用可追溯的影像还原真实行为过程。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">观察站简介</a></li>
+          <li><a href="#archive">影像档案</a></li>
+          <li><a href="#behavior">行为解析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题关键词</h4>
+        <ul>
+          <li><a href="#archive">章鱼触腕穿行观测</a></li>
+          <li><a href="#behavior">体表拟态机制解析</a></li>
+          <li><a href="#news">影像判读与观察日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <ul>
+          <li>邮箱：observe@lanqiang-ocean.example</li>
+          <li>工作时间：周一至周五 9:30–18:00</li>
+          <li>所在地：近海观测与影像整理中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝腔海洋观察站 · 内容仅供科普与影像研究参考</span>
+      <span>章鱼触腕行为 · 海洋生物拟态 · 穿行影像档案</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">拍摄与整理说明</h3>
+    <p id="modalText">本档案中的所有列出的影像均为自然状态记录。素材保留原始时间信息与拍摄环境说明，供读者对照判读，避免被夸张的传播标题带偏认知。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var films = document.querySelectorAll('.film');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      films.forEach(function(film){
+        var match = (f === 'all' || film.dataset.topic === f);
+        film.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      var label = chip.textContent;
+      showToast('已筛选：' + label + '，共 ' + visible + ' 段影像');
+    });
+  });
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        showToast('已取消喜欢');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已标记为喜欢');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已从收藏移除' : '已加入收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* subscribe */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  var emailInput = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，下一期观察简报将发送至 ' + val;
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* modal */
+  var modal = document.getElementById('infoModal');
+  var modalClose = document.getElementById('modalClose');
+  modalClose.addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* keyboard focus style enhancements */
+  document.addEventListener('keyup', function(e){
+    if(e.key === 'Tab'){ document.body.classList.add('keyboard-nav'); }
+  });
+})();
+</script>
+</body>
+</html>
